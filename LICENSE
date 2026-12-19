@@ -1,0 +1,52 @@
+FILOME Source-Available Non-Commercial License (All Rights Reserved)
+
+Copyright (c) 2026 Mukrim (https://github.com/mukrim0804)
+All Rights Reserved.
+
+This software, including its source code, architecture, UI layouts, compiled
+bundles, documentation, and brand assets ("the Software" — FILOME / Film Local
+Time), is the original intellectual property of Mukrim ("the Copyright Holder").
+
+1. LIMITED PERMITTED USE
+Permission is granted solely to:
+  (a) View, read, and inspect the source code and documentation in this
+      repository for personal learning, technical review, or portfolio
+      evaluation.
+  (b) Build and run the Software strictly for your own private, personal,
+      non-commercial use on your own personal devices.
+
+2. STRICTLY PROHIBITED ACTIONS
+Without prior express written authorization signed by the Copyright Holder,
+you are STRICTLY PROHIBITED from:
+  (a) Commercial Use: Selling, monetizing, licensing, renting, bundling in
+      paid or ad-supported applications, or using the Software (in whole or
+      in part) for any commercial product, SaaS, or revenue-generating service.
+  (b) Redistribution & Re-publishing: Distributing copies, binaries, APKs, or
+      hosted instances of the Software to third parties, including uploading
+      to Google Play Store, Apple App Store, F-Droid, third-party APK sites,
+      or public release mirrors.
+  (c) Rebranding, Claiming Authorship, or Plagiarism: Copying, cloning,
+      removing or altering copyright/attribution notices, replacing the FILOME
+      name or logo, or presenting the Software, its codebase, UI design, or
+      product concept as your own work (including in portfolios, competitions,
+      academic submissions, or competing applications).
+  (d) Derivative Works for Distribution: Creating, publishing, or sharing
+      modified or derivative versions of the Software with any third party.
+
+3. BRAND & TRADEMARK RIGHTS
+The name "FILOME" ("Film Local Time"), the Resume Seam logo mark, wordmark,
+iconography, and all files inside `docs/brand/` are the exclusive property of
+the Copyright Holder. No license or right to use these marks is granted.
+
+4. RESERVATION OF RIGHTS & DISCLAIMER
+All rights not expressly granted in Section 1 are strictly reserved by the
+Copyright Holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THE SOFTWARE.
+
+For licensing inquiries or written permission, contact the Copyright Holder
+via GitHub: https://github.com/mukrim0804/filome

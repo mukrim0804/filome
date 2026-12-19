@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 761 256" width="761" height="256" role="img" aria-labelledby="title">
+  <title id="title">FILOME horizontal logo (tonal zinc on dark)</title>
+  <g id="symbol">
+    <path fill="#A1A1AA" d="M50 46 H85.08 L132.42 128 L85.08 210 H50 A22 22 0 0 1 28 188 V68 A22 22 0 0 1 50 46 Z"/>
+    <path fill="#FFFFFF" d="M118.08 46 H206 A22 22 0 0 1 228 68 V188 A22 22 0 0 1 206 210 H118.08 L165.42 128 L118.08 46 Z"/>
+  </g>
+  <g id="wordmark">
+    <path fill="#FFFFFF" d="M270 76 H330 V94 H291 V119 H318 V136 H291 V180 H270 Z"/>
+    <path fill="#FFFFFF" d="M345 76 H366 V180 H345 Z"/>
+    <path fill="#FFFFFF" d="M384 76 H405 V162 H442 V180 H384 Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M492 73 C517.8 73 535 95 535 128 C535 161 517.8 183 492 183 C466.2 183 449 161 449 128 C449 95 466.2 73 492 73 Z M492 91 C479.68 91 470 107.28 470 128 C470 148.72 479.68 165 492 165 C504.32 165 514 148.72 514 128 C514 107.28 504.32 91 492 91 Z"/>
+    <path fill="#FFFFFF" d="M551 76 H571 L603 131.43 L635 76 H655 V180 H635 V114 L605 165.96 H601 L571 114 V180 H551 Z"/>
+    <path fill="#FFFFFF" d="M673 76 H735 V94 H694 V119 H723 V136 H694 V162 H735 V180 H673 Z"/>
+  </g>
+</svg>

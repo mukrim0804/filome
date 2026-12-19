@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FILOME</string>
+    <string name="notification_channel_name">FILOME Local Server</string>
+    <string name="notification_channel_desc">Keeps the local LAN media server running in the background.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Exact geometry from filome-kit/android/ic_launcher_monochrome.svg (Android 13+ Themed Icon, 1-color) -->
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M35.6,34.25 H41.65 L53.05,54 L41.65,73.75 H35.6 A5.6,5.6 0 0,1 30,68.15 V39.85 A5.6,5.6 0 0,1 35.6,34.25 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M49.45,34.25 H72.4 A5.6,5.6 0 0,1 78,39.85 V68.15 A5.6,5.6 0 0,1 72.4,73.75 H49.45 L60.85,54 L49.45,34.25 Z" />
+</vector>

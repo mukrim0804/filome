@@ -1,0 +1,92 @@
+/*
+ * FILOME Unified Design Tokens — MX Player UX x Cal.com Aesthetic
+ * Source of truth: DESIGN.md Section 8B
+ */
+
+:root {
+  /* Light Mode (Default) */
+  --bg-canvas: #ffffff;
+  --bg-surface-soft: #f8f9fa;
+  --bg-surface-card: #f5f5f5;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-strong: #e5e7eb;
+  --color-primary: #111111;
+  --color-primary-active: #242424;
+  --color-primary-disabled: #e5e7eb;
+  --color-on-primary: #ffffff;
+  --text-ink: #111111;
+  --text-body: #374151;
+  --text-muted: #6b7280;
+  --text-muted-soft: #898989;
+  --border-hairline: #e5e7eb;
+  --border-hairline-soft: #f3f4f6;
+  --shadow-popover: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.05);
+
+  /* Semantic & Sparingly Used Accents */
+  --color-accent: #3b82f6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  /* Fullscreen Video Player Stage (Always Dark) */
+  --player-canvas: #000000;
+  --player-scrim-top: linear-gradient(180deg, rgba(16, 16, 16, 0.82) 0%, transparent 100%);
+  --player-scrim-bottom: linear-gradient(0deg, rgba(16, 16, 16, 0.9) 0%, transparent 100%);
+  --player-panel-bg: rgba(16, 16, 16, 0.94);
+  --player-panel-card: #1a1a1a;
+  --player-hairline: rgba(255, 255, 255, 0.12);
+  --player-control-bg: rgba(26, 26, 26, 0.72);
+  --player-control-active: #ffffff;
+  --player-on-control-active: #111111;
+  --player-seek-track: rgba(255, 255, 255, 0.24);
+  --player-seek-buffered: rgba(255, 255, 255, 0.45);
+  --player-seek-progress: #ffffff;
+  --player-bookmark-dot: rgba(255, 255, 255, 0.7);
+  --player-badge-bg: rgba(16, 16, 16, 0.82);
+
+  /* Typography */
+  --font-display: "Cal Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Subtitle customizable size inside Player */
+  --subtitle-size: 1.15rem;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #101010;
+  --bg-surface-soft: #161618;
+  --bg-surface-card: #1a1a1a;
+  --bg-surface-elevated: #242426;
+  --bg-surface-strong: #27272a;
+  --color-primary: #ffffff;
+  --color-primary-active: #e5e7eb;
+  --color-primary-disabled: #2a2a2d;
+  --color-on-primary: #111111;
+  --text-ink: #ffffff;
+  --text-body: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-muted-soft: #71717a;
+  --border-hairline: #27272a;
+  --border-hairline-soft: #1f1f22;
+  --shadow-popover: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+}

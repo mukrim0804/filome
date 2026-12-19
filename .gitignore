@@ -1,0 +1,79 @@
+# =========================================================
+# FILOME — .gitignore (Security, Build, Local & Private)
+# =========================================================
+
+# Gradle, Kotlin & Android build artifacts
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Keystores, signing configs, secrets & credentials (CRITICAL)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+*.secret
+*.secrets
+
+# Local databases, personal media & runtime caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.webm
+*.log
+
+# Private developer notes, AI context & local scratch files
+CONTEXT.md
+DESIGN.md
+*.local.md
+scratch/
+.scratch/
+.agent/
+.claude/
+.gemini/
+
+# Web client / Node.js
+web-client/node_modules/
+web-client/dist/
+web-client/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.eslintcache
+
+# IDEs & OS files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

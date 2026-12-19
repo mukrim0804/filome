@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <!-- Small-size micro cut from filome-kit/masters/filome-symbol-small.svg (1-color status bar icon) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,36 H79.69 L132.81,128 L79.69,220 H40 A24,24 0 0,1 16,196 V60 A24,24 0 0,1 40,36 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M117.69,36 H216 A24,24 0 0,1 240,60 V196 A24,24 0 0,1 216,220 H117.69 L170.81,128 L117.69,36 Z" />
+</vector>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">FILOME app icon (obsidian tonal zinc)</title>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#101010"/>
+  <g id="symbol">
+    <path fill="#A1A1AA" d="M64 60 H92.37 L131.63 128 L92.37 196 H64 A18 18 0 0 1 46 178 V78 A18 18 0 0 1 64 60 Z"/>
+    <path fill="#FFFFFF" d="M118.87 60 H192 A18 18 0 0 1 210 78 V178 A18 18 0 0 1 192 196 H118.87 L158.13 128 L118.87 60 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 529 160" width="529" height="160" role="img" aria-labelledby="title">
+  <title id="title">FILOME wordmark</title>
+  <g id="wordmark">
+    <path fill="#101010" d="M32 28 H92 V46 H53 V71 H80 V88 H53 V132 H32 Z"/>
+    <path fill="#101010" d="M107 28 H128 V132 H107 Z"/>
+    <path fill="#101010" d="M146 28 H167 V114 H204 V132 H146 Z"/>
+    <path fill="#101010" fill-rule="evenodd" d="M254 25 C279.8 25 297 47 297 80 C297 113 279.8 135 254 135 C228.2 135 211 113 211 80 C211 47 228.2 25 254 25 Z M254 43 C241.68 43 232 59.28 232 80 C232 100.72 241.68 117 254 117 C266.32 117 276 100.72 276 80 C276 59.28 266.32 43 254 43 Z"/>
+    <path fill="#101010" d="M313 28 H333 L365 83.43 L397 28 H417 V132 H397 V66 L367 117.96 H363 L333 66 V132 H313 Z"/>
+    <path fill="#101010" d="M435 28 H497 V46 H456 V71 H485 V88 H456 V114 H497 V132 H435 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="101dp"
+    android:height="34dp"
+    android:viewportWidth="761"
+    android:viewportHeight="256">
+    <!-- Exact geometry from filome-kit/masters/filome-horizontal-tonal-light.svg -->
+    <path
+        android:fillColor="#FF71717A"
+        android:pathData="M50,44 H86 L134.5,128 L86,212 H50 A24,24 0 0,1 26,188 V68 A24,24 0 0,1 50,44 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M116,44 H206 A24,24 0 0,1 230,68 V188 A24,24 0 0,1 206,212 H116 L164.5,128 L116,44 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M270,76 H330 V94 H291 V119 H318 V136 H291 V180 H270 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M345,76 H366 V180 H345 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M384,76 H405 V162 H442 V180 H384 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:fillType="evenOdd"
+        android:pathData="M492,73 C517.8,73 535,95 535,128 C535,161 517.8,183 492,183 C466.2,183 449,161 449,128 C449,95 466.2,73 492,73 Z M492,91 C479.68,91 470,107.28 470,128 C470,148.72 479.68,165 492,165 C504.32,165 514,148.72 514,128 C514,107.28 504.32,91 492,91 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M551,76 H571 L603,131.43 L635,76 H655 V180 H635 V114 L605,165.96 H601 L571,114 V180 H551 Z" />
+    <path
+        android:fillColor="#FF101010"
+        android:pathData="M673,76 H735 V94 H694 V119 H723 V136 H694 V162 H735 V180 H673 Z" />
+</vector>
